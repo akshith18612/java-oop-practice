@@ -16,5 +16,8 @@ public void withdraw(double amount){
 public double getBalance() {
     return balance;
 }
+public void displayMessage() {
+    System.out.println("Welcome to Bank Account");
+}
 
 }
